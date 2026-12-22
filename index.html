@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <title>蔡于權｜異界收藏檔案</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Oswald:wght@500;600;700&display=swap');
+    :root{--ink:#11110f;--paper:#eee9dc;--red:#bd3028;--muted:#aaa394;--line:rgba(238,233,220,.22)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--ink);color:var(--paper);font-family:'Noto Sans TC',sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,90vw);margin:auto}
+    .top{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line);font-family:'Oswald',sans-serif;letter-spacing:.12em}
+    .brand{font-weight:700;font-size:1.1rem}.brand span{color:var(--red)}
+    nav{display:flex;gap:25px;font-size:.8rem;color:var(--muted)}
+    nav a:hover{color:var(--paper)}
+    .hero{min-height:76vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:70px 0 90px;position:relative}
+    .eyebrow{font:600 .8rem 'Oswald',sans-serif;letter-spacing:.24em;color:var(--red)}
+    h1{font-size:clamp(3.6rem,9vw,8rem);line-height:.95;margin:18px 0 25px;font-weight:900;letter-spacing:-.07em}
+    h1 span{display:block;color:var(--red);text-shadow:4px 4px 0 #eee9dc}
+    .intro{max-width:480px;color:#c4beaf;line-height:2;font-size:1rem}
+    .stamp{display:inline-block;margin-top:28px;border:1px solid var(--red);padding:10px 18px;color:var(--paper);font-size:.78rem;letter-spacing:.12em;transform:rotate(-3deg)}
+    .art{height:480px;position:relative;display:grid;place-items:center}
+    .moon{width:min(34vw,340px);aspect-ratio:1;border-radius:50%;background:var(--paper);position:absolute;right:8%;top:12%;box-shadow:0 0 90px #eee9dc22}
+    .moon:after{content:"";position:absolute;inset:12%;border:2px solid #111;border-radius:50%;transform:rotate(-24deg) scaleX(.7)}
+    .spirit{position:relative;z-index:1;width:230px;height:300px;background:var(--red);clip-path:polygon(50% 0,80% 12%,95% 43%,82% 72%,100% 100%,65% 88%,48% 100%,30% 87%,0 100%,17% 65%,5% 39%,20% 12%);filter:drop-shadow(14px 16px 0 #000);transform:rotate(8deg)}
+    .spirit:before,.spirit:after{content:"";position:absolute;top:39%;width:28px;height:42px;background:var(--ink);border-radius:50% 50% 8% 8%}
+    .spirit:before{left:28%;transform:rotate(18deg)}.spirit:after{right:28%;transform:rotate(-18deg)}
+    .seal{position:absolute;bottom:8%;left:5%;font:700 1.1rem 'Oswald';letter-spacing:.18em;border:2px solid var(--paper);padding:12px 16px;transform:rotate(-9deg)}
+    .section{padding:75px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}
+    .section-head h2{font-size:clamp(2rem,5vw,3.8rem);margin:8px 0 0;letter-spacing:-.05em}
+    .num{font:600 1rem 'Oswald';color:var(--red)}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{min-height:230px;border:1px solid var(--line);padding:28px;position:relative;overflow:hidden;background:linear-gradient(135deg,#ffffff08,transparent 60%)}
+    .card:after{content:attr(data-mark);position:absolute;right:18px;bottom:-35px;font:700 9rem 'Oswald';color:#eee9dc0b;line-height:1}
+    .card h3{font-size:1.55rem;margin:12px 0}.card p{color:#bdb7a9;line-height:1.9;max-width:440px}
+    .tag{font:600 .7rem 'Oswald';letter-spacing:.16em;color:var(--red)}
+    .quote{margin:55px 0 15px;padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:clamp(1.5rem,4vw,3rem);font-weight:900;line-height:1.5}
+    .quote em{font-style:normal;color:var(--red)}
+    footer{padding:28px 0 45px;color:#8f897d;font-size:.75rem;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:700px){nav{gap:12px}.hero{grid-template-columns:1fr;padding:60px 0 45px}.art{height:330px;grid-row:1}.moon{width:230px;right:12%}.spirit{width:170px;height:225px}.seal{bottom:0}.cards{grid-template-columns:1fr}.section{padding:55px 0}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#">Y.C. <span>／</span> FILE 001</a>
+    <nav><a href="#about">關於我</a><a href="#interest">興趣收藏</a><a href="#skill">我的專長</a></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="about">
+      <div>
+        <div class="eyebrow">PERSONAL ARCHIVE · UNKNOWN DIMENSION</div>
+        <h1>蔡于權<span>異界檔案</span></h1>
+        <p class="intro">歡迎來到我的個人檔案。比起平凡的日常，我更喜歡帶點神祕、奇幻與冒險氣息的世界。這裡收藏著我的興趣，也記錄著我的遊戲日常。</p>
+        <div class="stamp">CLASSIFIED · PROFILE 001</div>
+      </div>
+      <div class="art" aria-label="原創漫畫風格幽靈插畫">
+        <div class="moon"></div><div class="spirit"></div><div class="seal">BEYOND THE UNKNOWN</div>
+      </div>
+    </section>
+
+    <section class="section" id="interest">
+      <div class="section-head"><div><div class="eyebrow">01 / MY COLLECTION</div><h2>興趣・漫畫收藏</h2></div><div class="num">COLLECTOR</div></div>
+      <div class="cards">
+        <article class="card" data-mark="漫">
+          <div class="tag">MANGA FILE</div><h3>收集漫畫</h3>
+          <p>我的興趣是收集漫畫，尤其喜歡像《惡靈剋星》這類充滿靈異、奇幻氣氛與冒險感的作品。每一本漫畫，都是通往另一個世界的入口。</p>
+        </article>
+        <article class="card" data-mark="怪">
+          <div class="tag">FAVORITE GENRE</div><h3>神祕 × 奇幻</h3>
+          <p>喜歡有特殊事件、未知生物與超自然元素的故事。越是充滿謎團的世界，越讓人想繼續探索。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skill">
+      <div class="section-head"><div><div class="eyebrow">02 / MY SPECIALTY</div><h2>專長・遊戲領域</h2></div><div class="num">PLAYER</div></div>
+      <div class="cards">
+        <article class="card" data-mark="遊">
+          <div class="tag">GAMING SKILL</div><h3>手機遊戲</h3>
+          <p>我的專長是玩手機遊戲，平常喜歡挑戰不同玩法、熟悉角色特色，享受和朋友一起遊玩的樂趣。</p>
+        </article>
+        <article class="card" data-mark="5">
+          <div class="tag">CURRENT FAVORITE</div><h3>《第五人格》</h3>
+          <p>喜歡《第五人格》帶有推理、追逐與團隊合作的遊戲氣氛。每一場對局都像一段需要臨場判斷的冒險。</p>
+        </article>
+      </div>
+      <div class="quote">「探索未知，收集故事。<em>每一次冒險</em>，都是新的篇章。」</div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© 2026 蔡于權｜PERSONAL ARCHIVE</span><span>STAY CURIOUS. KEEP EXPLORING.</span></footer>
+</body>
+</html>
