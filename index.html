@@ -7,15 +7,39 @@
 <title>蔡于權｜個人首頁</title>
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:#17102f}
-body{display:flex;justify-content:center;align-items:flex-start}
-main{width:100%;max-width:1672px}
-img{display:block;width:100%;height:auto;object-fit:contain}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at top,#30205d 0%,#17102f 55%,#0d0a1c 100%);color:#f3edff;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{width:min(100%,1100px);margin:auto;padding:28px 20px 64px}
+.hero{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.portrait{width:100%;max-height:680px;object-fit:cover;object-position:center top;border-radius:22px;border:1px solid #9c7aff;box-shadow:0 0 35px #875cff55}
+.kicker{color:#c7aaff;letter-spacing:.22em;font-size:13px}
+h1{font-size:clamp(36px,6vw,64px);margin:12px 0;color:#fff;text-shadow:0 0 22px #a77bff88}
+h2{font-size:25px;color:#d6bdff;margin:0 0 16px}
+.intro{font-size:18px;line-height:2;color:#e8e0fa}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:30px}
+.card{padding:22px;border:1px solid #8060c9;border-radius:16px;background:#251b43cc;box-shadow:inset 0 0 22px #8e65d522}
+.card strong{display:block;color:#d6bdff;font-size:18px;margin-bottom:8px}
+.card p{margin:0;line-height:1.8;color:#eee7ff}
+footer{text-align:center;color:#ad9acb;font-size:13px;margin-top:36px}
+@media(max-width:720px){main{padding:18px 14px 44px}.hero{grid-template-columns:1fr;gap:24px}.portrait{max-height:560px;object-position:center 20%}.cards{grid-template-columns:1fr}.intro{font-size:16px}}
 </style>
 </head>
 <body>
 <main>
-<img src="https://raw.githubusercontent.com/roy006-del/personal_page/main/profile-character.jpg" alt="蔡于權的銀白髮角色個人首頁封面">
+<section class="hero">
+<img class="portrait" src="https://raw.githubusercontent.com/roy006-del/personal_page/main/profile-character.jpg" alt="銀白髮、紫色眼睛的漫畫風角色">
+<div>
+<div class="kicker">MY PROFILE</div>
+<h1>蔡于權</h1>
+<h2>關於我</h2>
+<p class="intro">大家好！我是蔡于權。<br>我喜歡收集漫畫，也熱愛玩遊戲，尤其是《第五人格》。<br>漫畫和遊戲讓我的生活充滿樂趣，也帶給我許多不同的靈感。</p>
+</div>
+</section>
+<section class="cards" aria-label="個人興趣與專長">
+<div class="card"><strong>✦ 興趣｜收集漫畫</strong><p>喜歡閱讀、收藏漫畫，享受漫畫故事與角色帶來的樂趣。</p></div>
+<div class="card"><strong>✦ 專長｜第五人格</strong><p>喜歡玩手機遊戲《第五人格》，享受思考策略與遊戲過程。</p></div>
+</section>
+<footer>TSai Yu-Chuan · 個人介紹</footer>
 </main>
 </body>
 </html>
