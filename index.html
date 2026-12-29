@@ -3,64 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17152f">
-<title>蔡于權｜個人漫畫檔案</title>
+<meta name="theme-color" content="#100d24">
+<title>蔡于權｜個人檔案</title>
 <style>
-:root{--purple:#34266f;--deep:#17152f;--white:#fffaff;--blue:#5578df;--ice:#b8d7ff;--lav:#c7b9ff;--pink:#ee68c5}
+:root{--ink:#100d24;--purple:#34266f;--blue:#5578df;--ice:#b8d7ff;--white:#fffaff;--red:#ef4568}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--white);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--purple)}
-body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.17;background-image:radial-gradient(var(--white) .85px,transparent .95px);background-size:5px 5px}
-body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.22;background:repeating-linear-gradient(125deg,transparent 0 70px,rgba(184,215,255,.28) 71px 73px,transparent 74px 140px)}
-main{position:relative;z-index:1;width:min(1120px,100%);margin:auto;padding:30px 22px 55px}
-.topline{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--white);padding:0 4px 12px;font-weight:900;letter-spacing:.16em;font-size:12px}
-.topline span:last-child{color:var(--ice)}
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px;align-items:center;margin:34px 0 26px;padding:30px;background:var(--deep);border:5px solid var(--white);box-shadow:12px 12px 0 var(--blue);clip-path:polygon(0 0,97% 0,100% 8%,100% 100%,3% 100%,0 92%)}
-.hero:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background:radial-gradient(var(--ice) .9px,transparent 1px);background-size:6px 6px}
-.art{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#829cff,#49347f 72%);border:4px solid var(--white);box-shadow:8px 8px 0 #080817;overflow:hidden}
-.art:before{content:"";position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.25) 0deg 1deg,transparent 1deg 12deg);opacity:.55}
-.art:after{content:"";position:absolute;inset:12px;border:2px solid rgba(255,255,255,.55);pointer-events:none}
-.portrait{position:relative;z-index:1;width:100%;height:520px;object-fit:contain;object-position:center bottom;filter:drop-shadow(7px 7px 0 rgba(15,12,37,.7))}
-.copy{position:relative;z-index:1}
-.kicker{display:inline-block;padding:7px 13px;background:var(--ice);color:var(--deep);border:3px solid var(--white);font-size:12px;font-weight:1000;letter-spacing:.2em;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--blue)}
-h1{margin:20px 0 8px;font-size:clamp(42px,7vw,76px);line-height:1.05;font-weight:1000;letter-spacing:.08em;text-shadow:4px 4px 0 var(--blue),8px 8px 0 #090817}
-.subtitle{margin:0 0 22px;color:var(--ice);font-size:14px;font-weight:900;letter-spacing:.22em}
-h2{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:23px}
-h2:before{content:"";width:24px;height:5px;background:var(--pink);transform:skew(-25deg)}
-.intro{margin:0;padding:18px 19px;background:var(--white);color:var(--deep);border:4px solid var(--deep);outline:2px solid var(--white);font-size:17px;line-height:2;font-weight:750;box-shadow:7px 7px 0 var(--blue)}
-.section-title{display:flex;align-items:center;gap:14px;margin:38px 0 16px}
-.section-title h2{margin:0;font-size:25px;text-shadow:3px 3px 0 var(--deep)}
-.section-title small{color:var(--ice);font-weight:900;letter-spacing:.18em}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.card{position:relative;min-height:175px;padding:23px;background:#d9d4ff;color:var(--deep);border:4px solid var(--deep);box-shadow:8px 8px 0 var(--white);overflow:hidden}
-.card:nth-child(2){background:#c9e2ff;transform:translateY(12px)}
-.card:after{content:"";position:absolute;width:120px;height:120px;right:-28px;bottom:-35px;border:12px solid rgba(52,38,111,.12);border-radius:50%}
-.card .num{font-size:12px;font-weight:1000;letter-spacing:.18em;color:var(--purple)}
-.card strong{display:block;margin:10px 0;font-size:22px}
-.card p{position:relative;z-index:1;margin:0;line-height:1.8;font-weight:700}
-footer{margin-top:52px;padding-top:14px;border-top:3px solid var(--white);text-align:center;color:var(--ice);font-size:12px;font-weight:800;letter-spacing:.16em}
-@media(max-width:760px){main{padding:18px 14px 40px}.hero{grid-template-columns:1fr;gap:24px;padding:17px;margin-top:22px}.art{min-height:300px}.portrait{height:390px}.cards{grid-template-columns:1fr;gap:18px}.card:nth-child(2){transform:none}.intro{font-size:15px}h1{font-size:54px}}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--white);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;background:var(--ink)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at 78% 18%,rgba(85,120,223,.36),transparent 38%),radial-gradient(ellipse at 10% 85%,rgba(103,53,177,.34),transparent 42%),repeating-linear-gradient(118deg,transparent 0 70px,rgba(184,215,255,.045) 71px 73px,transparent 74px 130px)}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.16;background-image:radial-gradient(var(--ice) .8px,transparent .9px);background-size:6px 6px}
+main{position:relative;z-index:1;width:min(1120px,100%);margin:auto;padding:34px 22px 58px}
+.topline{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid rgba(184,215,255,.55);padding:0 2px 13px;margin-bottom:28px;color:var(--ice);font-size:12px;letter-spacing:.28em;font-weight:900}
+.topline span:last-child{color:#f48aa7}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:center;position:relative;padding:28px 18px 38px}
+.hero:before{content:"";position:absolute;z-index:-1;right:2%;top:8%;width:53%;height:82%;background:linear-gradient(140deg,rgba(85,120,223,.28),rgba(52,38,111,.1));clip-path:polygon(12% 0,100% 7%,88% 100%,0 86%);border:1px solid rgba(184,215,255,.3)}
+.photo-wrap{position:relative;max-width:440px;margin:auto}
+.photo-wrap:before{content:"";position:absolute;inset:-13px 13px 13px -13px;border:3px solid var(--ice);transform:skew(-3deg);box-shadow:10px 10px 0 rgba(85,120,223,.55)}
+.portrait{display:block;position:relative;width:100%;max-height:640px;object-fit:contain;object-position:center bottom;border:4px solid var(--white);background:linear-gradient(145deg,#829cff,#49347f);box-shadow:12px 12px 0 var(--purple);filter:contrast(1.06) saturate(.9)}
+.kicker{display:inline-block;padding:7px 13px;border:2px solid var(--ice);color:var(--ice);font-size:12px;letter-spacing:.24em;font-weight:900;transform:skew(-9deg);background:rgba(16,13,36,.7)}
+h1{font-size:clamp(48px,8vw,88px);line-height:1.12;letter-spacing:.08em;margin:20px 0 12px;font-weight:900;text-shadow:4px 4px 0 var(--purple),8px 8px 0 #070611}
+h1:after{content:"";display:block;width:130px;height:7px;margin-top:17px;background:linear-gradient(90deg,var(--red),var(--blue),transparent);transform:skew(-28deg)}
+h2{font-size:20px;letter-spacing:.2em;color:var(--ice);margin:20px 0 12px}
+.intro{font-size:16px;line-height:2.05;margin:0;padding:18px 20px;background:rgba(255,250,255,.96);color:#17152f;border-left:7px solid var(--red);box-shadow:8px 8px 0 rgba(85,120,223,.55);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 18px 0}
+.card{position:relative;min-height:158px;padding:22px 23px;background:linear-gradient(135deg,rgba(52,38,111,.95),rgba(23,21,47,.98));border:2px solid var(--ice);box-shadow:7px 7px 0 rgba(85,120,223,.55);clip-path:polygon(0 0,94% 0,100% 14%,100% 100%,6% 100%,0 87%)}
+.card:before{content:"";position:absolute;left:0;top:0;width:48px;height:5px;background:var(--red)}
+.card strong{display:block;color:var(--ice);font-size:19px;letter-spacing:.08em;margin-bottom:12px}
+.card p{margin:0;color:var(--white);font-size:14px;line-height:1.9}
+footer{margin:36px 18px 0;padding-top:14px;border-top:1px solid rgba(184,215,255,.4);text-align:center;color:rgba(184,215,255,.8);font-size:11px;letter-spacing:.2em}
+@media(max-width:720px){main{padding:20px 14px 42px}.topline{font-size:10px;letter-spacing:.12em}.hero{grid-template-columns:1fr;gap:30px;padding:16px 8px 26px}.photo-wrap{width:min(88%,390px)}.portrait{max-height:540px}.hero:before{width:90%;height:46%;top:2%;right:0}.copy{padding:0 5px}h1{font-size:clamp(48px,14vw,72px)}.cards{grid-template-columns:1fr;margin:18px 8px 0}.card{min-height:0}}
 </style>
 </head>
 <body>
 <main>
-<header class="topline"><span>YU-CHUAN TSAI / PROFILE FILE</span><span>NO. 001 · PERSONAL ARCHIVE</span></header>
+<div class="topline"><span>PERSONAL FILE / NO. 001</span><span>PROFILE — 2026</span></div>
 <section class="hero">
-<div class="art"><img class="portrait" src="https://raw.githubusercontent.com/roy006-del/personal_page/main/profile-character.jpg" alt="銀白髮漫畫角色"></div>
+<div class="photo-wrap"><img class="portrait" src="https://raw.githubusercontent.com/roy006-del/personal_page/main/profile-character.jpg" alt="銀白髮漫畫風角色"></div>
 <div class="copy">
-<div class="kicker">CHARACTER PROFILE</div>
+<div class="kicker">MY PROFILE</div>
 <h1>蔡于權</h1>
-<p class="subtitle">MY WORLD · MY STORY</p>
-<h2>關於我</h2>
-<p class="intro">大家好！我是蔡于權。<br>我喜歡收集漫畫，特別喜歡《惡靈剋星》這類充滿奇幻氣氛與精彩故事的作品。平常也喜歡玩手機遊戲《第五人格》，享受遊戲中的推理與策略。</p>
+<h2>關於我 / ABOUT ME</h2>
+<p class="intro">大家好！我是蔡于權。<br>我的興趣是收集漫畫，喜歡充滿想像力、神祕氣氛與精彩劇情的作品。<br>我的專長是玩手機遊戲《第五人格》，享受遊戲中的推理、策略與挑戰。</p>
 </div>
 </section>
-<div class="section-title"><h2>興趣與專長</h2><small>INTERESTS / SKILLS</small></div>
 <section class="cards" aria-label="個人興趣與專長">
-<article class="card"><div class="num">01 / INTEREST</div><strong>✦ 收集漫畫</strong><p>喜歡閱讀和收藏漫畫，欣賞不同角色設定、故事劇情與奇幻世界觀。</p></article>
-<article class="card"><div class="num">02 / SKILL</div><strong>✦ 第五人格</strong><p>我的專長是玩手機遊戲《第五人格》，喜歡研究角色特色、判斷局勢和安排策略。</p></article>
+<article class="card"><strong>01 / 興趣：收集漫畫</strong><p>喜歡閱讀和收藏漫畫，特別欣賞帶有黑暗奇幻、懸疑氣氛與熱血冒險感的故事。</p></article>
+<article class="card"><strong>02 / 專長：第五人格</strong><p>喜歡玩手機遊戲《第五人格》，在每場對局中思考策略、觀察局勢並享受挑戰。</p></article>
 </section>
-<footer>TSai Yu-Chuan · PERSONAL PROFILE</footer>
+<footer>TSai Yu-Chuan　／　END OF FILE</footer>
 </main>
 </body>
 </html>
